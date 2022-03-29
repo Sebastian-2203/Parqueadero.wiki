@@ -12,7 +12,7 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| ![mockupmedicos](https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)|
+| Mockup| ![image](https://user-images.githubusercontent.com/63741025/160646484-e193a31e-a47d-4474-9a89-583b343d2f4e.png)|
 
 ## Flujo
 
