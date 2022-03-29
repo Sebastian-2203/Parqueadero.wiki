@@ -8,7 +8,7 @@
 | Descripción | Gestionar el ingreso y salida de vehículos en un parqueadero teniendo en cuenta los 20 espacios disponibles del parqueadero y los datos necesarios para el ingreso del vehículo y la salida, como lo son: La placa del vehículo, la fecha de ingreso al parqueadero, la hora de ingreso del vehículo, la identificación del conductor.  |
 | Datos entrada| identificación del conductor ,Fecha de ingreso al parqueadero, Hora de ingreso del vehículo y la placa del vehículo |
 | Datos salida| N/A |
-| Actor | usuario |
+| Actor | Cliente |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
@@ -20,10 +20,9 @@
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que la fecha de nacimiento menor a hoy|
-| | 5. Validar la fecha de cita sea mayor a hoy|
-| | 6. Validar el tipo de fecha según la edad del paciente|
-| | 7. Generar el mensaje de creación de la cita. |
+| | 4. Validar que la fecha de ingreso no sea menor a hoy|
+| | 5. Validar que la hora de ingreso no sea menor a la hora actual||
+| | 7. Generar el mensaje de registro del vehículo. |
 
 ## Excepciones
 
