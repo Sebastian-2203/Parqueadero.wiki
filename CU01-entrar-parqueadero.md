@@ -3,7 +3,6 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | Sebastian - 26/03/2022 |
 | Nombre | Entrada al parqueadero |
 | Descripción | Gestionar el ingreso al un parqueadero teniendo en cuenta los 20 espacios disponibles, la identificación del conductor, la placa del vehículo, la fecha y hora de ingreso al parqueadero, se debe restar un cupo cada vez que un vehículo nuevo llega al parqueadero |
 | Datos entrada| identificación del conductor ,Fecha de ingreso al parqueadero, Hora de ingreso del vehículo y la placa del vehículo |
@@ -12,6 +11,7 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
+| Autor | Sebastian - 26/03/2022 |
 | Mockup| ![image](https://user-images.githubusercontent.com/63741025/160646484-e193a31e-a47d-4474-9a89-583b343d2f4e.png)|
 
 ## Flujo
