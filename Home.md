@@ -1,7 +1,7 @@
 ### Proyecto Parqueadero
-Esta aplicación se construye como un proyecto para programacion orientada a objetos, con el objetivo de gestionar de manera correcta y eficaz un parqueadero.
+Esta aplicación ayuda a gestionar un parqueadero que al ingresar un nuevo vehículo se debe pedir los datos necesarios como lo son la identificación del conductor, la placa del vehículo, la fecha y hora de ingreso, a demás de debe verificar la capacidad del parqueadero en el momento de entrar ya que se cuenta con cupo limitado, al entrar un vehículo se debe restar un cupo y al salir se suma un cupo, para la salida del vehículo se toma en cuenta la placa.
 
-La aplicación es versión Stand-alone que gestiona un parqueadero. 
+Esta aplicación requiere la identificación del conductor, Fecha y hora de ingreso del vehículo y la placa del vehículo 
 
 | Requerimientos | Versión |
 |------|-----|
