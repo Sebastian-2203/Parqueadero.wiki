@@ -2,5 +2,7 @@
 
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
-| [CU01](CU01-gestion-parqueadero) | Gestión Parqueadero.   | Alta | 
+| [CU01](CU01-entrar-parqueadero) | Entrar al Parqueadero.   | Alta |
+| [CU02](CU02-salir-parqueadero) | Salir al Parqueadero.   | Alta | 
+ 
 
