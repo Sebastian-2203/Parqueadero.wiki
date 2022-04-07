@@ -3,7 +3,7 @@
 
 | Campo| Información|
 | -----| ---- |
-| Nombre | Salida del parqueadero |
+| Nombre | Salir del parqueadero |
 | Descripción | Gestionar la salida del vehículo del parqueadero, solicitando la placa del vehiculo autorizando asi la salida  y aumentando un cupo en el parqueadero. |
 | Datos entrada| identificación del conductor ,Fecha de ingreso al parqueadero, Hora de ingreso del vehículo y la placa del vehículo |
 | Datos salida| Hora de salida del vehiculo del parqueadero |
