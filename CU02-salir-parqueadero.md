@@ -1,5 +1,5 @@
-### Almacenar un destino de viaje
-## Identificación
+### Proyecto
+## Parqueadero
 
 | Campo| Información|
 | -----| ---- |
