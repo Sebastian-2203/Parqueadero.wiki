@@ -4,5 +4,5 @@
 |-------------------------|---------------|-------------------------|
 | [CU01](CU01-entrar-parqueadero) | Entrar al Parqueadero.   | Alta |
 | [CU02](CU02-salir-parqueadero) | Salir del Parqueadero.   | Alta | 
-| [CU03](CU03- calcular-precio | Calcular el precio.   | Alta |
+| [CU03](CU03-calcular-precio | Calcular el precio.   | Alta |
 
