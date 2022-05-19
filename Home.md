@@ -7,6 +7,6 @@ Esta aplicación requiere la identificación del conductor, Fecha y hora de ingr
 | Requerimientos | Versión |
 |------|-----|
 | JDK |1.8 o superior|
-| JUNIT | 4 |
+| JUnit | 4 |
 | GestorArchivos | 2.0 |
 | Jcalendar | 1.4 |
