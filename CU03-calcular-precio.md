@@ -4,7 +4,7 @@
 | Campo| Información|
 | -----| ---- |
 | Nombre | Calcular el precio a pagar en el parqueadero. |
-| Descripción | Calcular el precio que se debe pagar de acuerdo al tiempo transcurrido en el parqueadero, para que el usuario al poner la placa de su vehiculo ademas de los datos del tiempo tambien le arroje el precio que debe pagar en el momento de retirar el vehiculo. |
+| Descripción | Calcular el precio que se debe pagar de acuerdo al tiempo transcurrido en el parqueadero, teniendo una tarifa de 500 pesos la hora, para que el usuario al poner la placa de su vehiculo ademas de los datos del tiempo tambien le arroje el precio que debe pagar en el momento de retirar el vehiculo. |
 | Datos entrada| Placa del vehiculo |
 | Datos salida| Precio a pagar por el tiempo en el parqueadero |
 | Actor | Usuario |
