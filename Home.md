@@ -6,4 +6,5 @@ Esta aplicación requiere la identificación del conductor, Fecha y hora de ingr
 | Requerimientos | Versión |
 |------|-----|
 | JDK |1.8 o superior|
+| jUNIT | 5 |
 
