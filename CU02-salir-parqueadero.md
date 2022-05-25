@@ -12,7 +12,7 @@
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Autor | Sebastian - 26/03/2022 |
-| Mockup| ![Anotación 2022-04-05 115938](https://user-images.githubusercontent.com/63741025/161809603-4498b0eb-f733-4f70-8899-0891c0308087.png)|
+| Mockup| ![image](https://user-images.githubusercontent.com/63741025/170346166-c6177481-d606-436b-a8cb-5aefdc11ec2c.png)|
 
 ## Flujo
 
